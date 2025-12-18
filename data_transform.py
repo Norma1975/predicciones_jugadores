@@ -27,7 +27,6 @@ try:
     archivo_excel = 'maximos_goleadores_efic.xlsx'
     max_goleadores_efic.to_excel(archivo_excel, index=False)
     print(f"Datos exportados exitosamente a {archivo_excel}")
- 
- 
+  
  except Exception as e:
     print(f"Error al transformar los datos: {e}")
